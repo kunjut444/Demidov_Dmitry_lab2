@@ -1,0 +1,14 @@
+# Данные (по условию в репозиторий не добавляются)
+data/
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+.idea/
+.vscode/
+
+# models/ НЕ игнорируем: обученные модели должны лежать в репозитории
